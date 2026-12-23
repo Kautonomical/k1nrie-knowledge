@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "64466b03d0efc63b",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f84e10db3f8ed03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b8d8e281a5bc2f61",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "论文/StereoSonar（IROS 2020）.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "StereoSonar（IROS 2020）"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8f75b5ed9fe29959",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6785c639782c6fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "175f7f3d12404f62",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "743c3f193feb540c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "ef6dc6d14fce5a43",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f09d8d4995b5197b",
+    "type": "split",
+    "children": [
+      {
+        "id": "ba6b6a4f9021f766",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "769f145a8a1b216b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "论文/StereoSonar（IROS 2020）.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "1a42b4ac746f2bfa",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "论文/StereoSonar（IROS 2020）.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "65842767fc7ec0fd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "69accb5665089c18",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "8ab28e5d224d100a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "论文/StereoSonar（IROS 2020）.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "b8d8e281a5bc2f61",
+  "lastOpenFiles": [
+    "kinrie-knowledge-vault-starter/GitHub-入門.md",
+    "论文/StereoSonar（IROS 2020）.pdf",
+    "kinrie-knowledge-vault-starter/80-AI/俾hills嘅任務/README.md",
+    "kinrie-knowledge-vault-starter/80-AI/hills輸出/README.md",
+    "kinrie-knowledge-vault-starter/tools/盤點Markdown.ps1",
+    "kinrie-knowledge-vault-starter/tools/盤點Markdown.sh",
+    "kinrie-knowledge-vault-starter/tools/每月快照.sh",
+    "kinrie-knowledge-vault-starter/tools/每月快照.ps1",
+    "kinrie-knowledge-vault-starter/90-Templates/項目模板.md",
+    "kinrie-knowledge-vault-starter/90-Templates/論文詞彙模板.md",
+    "kinrie-knowledge-vault-starter/90-Templates/行業訊號模板.md",
+    "kinrie-knowledge-vault-starter/90-Templates/AI任務包模板.md",
+    "kinrie-knowledge-vault-starter/90-Templates/每週總結模板.md",
+    "kinrie-knowledge-vault-starter/80-AI/俾hills嘅任務",
+    "kinrie-knowledge-vault-starter/80-AI/hills輸出",
+    "kinrie-knowledge-vault-starter/60-Private/README-私人區.md",
+    "kinrie-knowledge-vault-starter/03-Tasks/待辦總表.md",
+    "kinrie-knowledge-vault-starter/00-Inbox/待整理",
+    "kinrie-knowledge-vault-starter/00-Inbox/AI草稿",
+    "kinrie-knowledge-vault-starter/同步範圍設定.md",
+    "kinrie-knowledge-vault-starter/公司機部署與離開清除清單.md",
+    "kinrie-knowledge-vault-starter/tools",
+    "kinrie-knowledge-vault-starter/README-使用說明.md",
+    "kinrie-knowledge-vault-starter/Dashboard.md",
+    "kinrie-knowledge-vault-starter/BACKUP-備份方案.md",
+    "kinrie-knowledge-vault-starter/AI-接入協議.md",
+    "kinrie-knowledge-vault-starter/AI-README.md",
+    "论文/论文.md",
+    "规划/工作规划_2026-12至2027-01.md",
+    "规划/12月.md",
+    "规划/4600355b08224b79b1ec156d5da6d793.png",
+    "电机/关节电机调研.md"
+  ]
+}

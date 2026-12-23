@@ -1,0 +1,6 @@
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+*.sync-conflict-*
+# 私人區：獨立倉庫，只同步家用機，唔入主倉庫
+60-Private/
